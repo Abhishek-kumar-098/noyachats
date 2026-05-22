@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_height">640dp</dimen>
+    <dimen name="card_radius">18dp</dimen>
+    <dimen name="button_radius">14dp</dimen>
+    <dimen name="input_radius">14dp</dimen>
+    <dimen name="avatar_size_small">36dp</dimen>
+    <dimen name="avatar_size_medium">50dp</dimen>
+    <dimen name="avatar_size_large">88dp</dimen>
+    <dimen name="bubble_max_width">280dp</dimen>
+    <dimen name="bottom_nav_height">60dp</dimen>
+    <dimen name="top_bar_height">64dp</dimen>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main App Theme - NO SplashScreen dependency needed -->
+    <style name="Theme.NovaChat" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/nova_primary</item>
+        <item name="colorPrimaryVariant">@color/nova_primary_dark</item>
+        <item name="colorOnPrimary">@color/nova_deep</item>
+        <item name="colorSecondary">@color/nova_secondary</item>
+        <item name="colorSurface">@color/nova_surface</item>
+        <item name="android:colorBackground">@color/nova_deep</item>
+        <item name="android:windowBackground">@color/nova_deep</item>
+        <item name="android:statusBarColor">@color/nova_deep</item>
+        <item name="android:navigationBarColor">@color/nova_deep</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Button Style - fixed stateListAnimator -->
+    <style name="NovaPrimaryButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/nova_deep</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="rippleColor">@color/nova_primary_dark</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <!-- Input Layout Style -->
+    <style name="NovaInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">@color/input_bg</item>
+        <item name="boxStrokeColor">@color/input_stroke</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="hintTextColor">@color/text_hint</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+    </style>
+
+</resources>

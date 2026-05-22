@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nova Chat</string>
+    <string name="tagline">Connect Beyond Limits</string>
+    <string name="login">Sign In</string>
+    <string name="register">Create Account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="username">Username</string>
+    <string name="no_account">Don\'t have an account? </string>
+    <string name="has_account">Already have an account? </string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="messages">Messages</string>
+    <string name="search_placeholder">Search people...</string>
+    <string name="type_message">Type a message...</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="typing">typing...</string>
+</resources>

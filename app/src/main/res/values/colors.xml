@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nova Chat Brand Colors -->
+    <color name="nova_deep">#0A0E1A</color>
+    <color name="nova_surface">#111827</color>
+    <color name="nova_card">#1A2235</color>
+    <color name="nova_elevated">#212D45</color>
+    <color name="nova_border">#2A3A55</color>
+
+    <!-- Accent - Electric Cyan/Purple -->
+    <color name="nova_primary">#00D4FF</color>
+    <color name="nova_primary_dark">#0099CC</color>
+    <color name="nova_secondary">#7B61FF</color>
+    <color name="nova_gradient_start">#00D4FF</color>
+    <color name="nova_gradient_end">#7B61FF</color>
+
+    <!-- Message bubbles -->
+    <color name="bubble_sent">#00D4FF</color>
+    <color name="bubble_sent_dark">#0099CC</color>
+    <color name="bubble_received">#1A2235</color>
+    <color name="bubble_text_sent">#0A0E1A</color>
+    <color name="bubble_text_received">#E8F4FD</color>
+
+    <!-- Text -->
+    <color name="text_primary">#F0F6FF</color>
+    <color name="text_secondary">#8BA3C7</color>
+    <color name="text_hint">#4A6080</color>
+
+    <!-- Status -->
+    <color name="online_green">#00E676</color>
+    <color name="offline_gray">#4A6080</color>
+
+    <!-- Error -->
+    <color name="error_red">#FF4757</color>
+
+    <!-- Input -->
+    <color name="input_bg">#1A2235</color>
+    <color name="input_stroke">#2A3A55</color>
+
+    <!-- Transparent variants -->
+    <color name="nova_primary_alpha">#1A00D4FF</color>
+    <color name="nova_secondary_alpha">#1A7B61FF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
